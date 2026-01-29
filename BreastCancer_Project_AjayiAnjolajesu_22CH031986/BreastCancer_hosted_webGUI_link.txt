@@ -2,5 +2,5 @@ Name: Ajayi Anjolajesu
 Matric Number: 22CH031986
 Machine Learning Algorithm Used: Logistic Regression (via Scikit-Learn Pipeline)
 Model persistence method used: Joblib
-Live URL of the hosted application: https://bychiamaka-breast-cancer.streamlit.app/
-GitHub repository link: https://github.com/ByChiamaka/Breast-Cancer-Project
+Live URL of the hosted application: https://breastcancer-project-ajayianjolajesu.onrender.com
+GitHub repository link: https://github.com/anjolajesuajayi/BreastCancer_Project_AjayiAnjolajesu_22CH031986.git
